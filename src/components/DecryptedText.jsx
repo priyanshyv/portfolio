@@ -162,6 +162,7 @@ export default function DecryptedText({
 
   useEffect(() => {
     if (animateOn !== 'view') return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
     const observerCallback = (entries) => {
       entries.forEach((entry) => {
@@ -204,7 +205,7 @@ export default function DecryptedText({
       {...hoverProps}
       {...props}
     >
-      <span className="sr-only">{displayText}</span>
+      <span className="sr-only">{text}</span>
 
       <span aria-hidden="true">
         {displayText.split('').map((char, index) => {

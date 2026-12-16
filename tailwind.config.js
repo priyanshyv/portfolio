@@ -5,10 +5,11 @@ export default {
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
-    fontFamily:{
-      retro:["VT323", "monospace"],
-    }
+    extend: {
+      fontFamily: {
+        retro: ["VT323", "monospace"],
+      },
+    },
   },
   plugins: [],
 }
